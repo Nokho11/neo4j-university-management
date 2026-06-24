@@ -1,0 +1,26 @@
+code,intitule,credits,departement
+INFO101,Algorithmique,4,Informatique
+INFO102,Programmation orientée objet,4,Informatique
+INFO201,Structures de données,3,Informatique
+INFO202,Systèmes d'exploitation,3,Informatique
+INFO301,Bases de données,4,Informatique
+INFO302,Réseaux informatiques,3,Informatique
+INFO401,Intelligence artificielle,4,Informatique
+INFO402,Sécurité informatique,3,Informatique
+MATH101,Analyse mathématique,3,Mathématiques
+MATH102,Algèbre linéaire,3,Mathématiques
+MATH201,Probabilités et statistiques,3,Mathématiques
+MATH202,Mathématiques discrètes,3,Mathématiques
+PHYS101,Physique générale,3,Sciences
+PHYS201,Électronique,3,Sciences
+GENIE101,Génie logiciel,4,Génie
+GENIE201,Architecture logicielle,4,Génie
+GENIE301,DevOps et Cloud,3,Génie
+WEB101,Développement web,3,Informatique
+DATA101,Science des données,4,Informatique
+PROJET501,Projet de fin d'études,6,Transversal
+WEB201,Developpement web avance,3,Informatique
+GENIE302,Gestion de projets agiles,3,Genie
+DATA201,Apprentissage automatique,4,Informatique
+MATH301,Analyse numerique,3,Mathematiques
+INFO403,Cybersecurite avancee,3,Informatique
