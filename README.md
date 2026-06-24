@@ -1,6 +1,6 @@
 # Requêtes Cypher — Système de gestion universitaire Neo4j
 
-Projet NoSQL · Master 1 Big Data Analytics · UNCHK · 2024–2025  
+Projet NoSQL 
 Réalisé par : **Ndèye Sokhna NOKHO**
 
 ---
